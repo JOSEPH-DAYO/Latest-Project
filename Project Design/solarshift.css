@@ -1,0 +1,122 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.header-content{
+    display:flex;
+    justify-content: space-around;
+    background-color: rgb(56, 62, 80);
+    align-items: center;
+    padding: 12px;
+    color: white;
+    border:5px solid rgb(156, 89, 89);
+}
+.list{
+    display:contents;
+    justify-content: space-between;
+}
+.header-button{
+    height:4em;
+    width:10em;
+    border-radius: 16px;
+    color:white;
+    background-color: rgb(77, 236, 63);
+    box-shadow: none;
+    border:none;
+}
+.image{
+    border-radius:50%;
+}
+.view-content{
+    color: white;
+    background-color:rgb(23, 23, 39);
+    display: flex;
+    padding: 8em 2em;
+}
+.top{
+    background-color: rgb(81, 221, 123);
+    color:white;
+    border-radius: 17px;
+    display: inline;
+    padding: 2%;
+}
+#main-h1{
+    padding-top: 6%;
+    padding-bottom: 14%;
+}
+#main-p1{
+    font-size: large;
+    line-height: 1.5em;
+    max-width: 460px;
+    min-width: 160px;
+}
+#main-p2{
+    margin-bottom: 4.7em;
+    font-size: 23px;
+}
+.main-button1{
+    width:12em;
+    height: 3em;
+    color: white;
+    background-color: green;
+    border:none;
+    border-radius: 12px;
+}
+.main-button2{
+    width:12em;
+    height: 3em;
+    color: white;
+    border-radius: 12px;
+    border: 0.6px solid white;
+    background-color: rgb(21, 29, 41);
+    margin-top: 16px;
+    margin-bottom: 3em;
+}
+#trees-saved{
+    color:rgb(97, 230, 93);
+    display: flex;
+    flex-direction: column;
+}
+#t1,#t2{
+    color:white;
+}
+#offset{
+    color:rgb(97, 230, 93);
+    display: flex;
+    flex-direction: column;
+}
+.content{
+    display: flex;
+    gap: 40px;
+}
+#n1,#n2{
+    font-size: 40px;
+}
+.right-section{
+    border:2px white solid;
+    border-radius: 12px;
+    margin-left: 16em;
+    padding: 29px;
+    width:fit-content;
+    /* box-shadow: #000 ; */
+}
+.aside-p1{
+    font-size: 12px;
+}
+.aside-h1{
+    font-size: 20px;
+}
+.aside-h2{
+    font-size: 17px;
+    margin-top: 1.2em;
+}
+/* .stacking-section{
+   
+} */
+#sec1{
+    
+    border:2px white solid;
+    border-radius: 12px;
+    align-items: center;
+    justify-content: center;
+}
